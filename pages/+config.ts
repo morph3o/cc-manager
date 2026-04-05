@@ -6,8 +6,8 @@ import vikeReact from "vike-react/config";
 
 export default {
   // https://vike.dev/head-tags
-  title: "My Vike App",
-  description: "Demo showcasing Vike",
+  title: "Card Manager",
+  description: "Personal credit card expense tracker",
 
   extends: [vikeReact],
 } satisfies Config;
